@@ -1,0 +1,12 @@
+[project]
+name = "foundation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beeai-framework[wikipedia]>=0.1.61",
+    "fastapi>=0.120.3",
+    "sse-starlette>=3.0.3",
+    "uvicorn>=0.38.0",
+]
